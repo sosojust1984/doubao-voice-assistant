@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+config.json
+keywords.txt
+notes.md
+logs/
+venv/
+models/
+*.log
+.DS_Store
